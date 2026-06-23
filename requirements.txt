@@ -1,0 +1,9 @@
+numpy
+pandas
+polars
+scikit-learn
+torch
+matplotlib
+seaborn
+xgboost
+umap-learn
